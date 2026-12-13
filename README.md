@@ -27,7 +27,3 @@
 |---|---|
 | **[AI Trading Desk](https://github.com/blsssdsavip/ai-trading-desk)** | A full desk on any model: Grok Bot, Claude Code, Codex, Gemini CLI. 270 checked tools, MCP config builder, risk calculator, 44 prompts. **[aidesk.trade](https://aidesk.trade)** |
 | **[Grok Trading Bots](https://github.com/blsssdsavip/grok-trading-bots)** | 373 checked Grok Bots for memecoins, perps and prediction markets. One prompt picks your 10. **[grokbots.trade](https://grokbots.trade)** |
-
-**Guides:** [best open-source AI trading tools](https://aidesk.trade/guides/best-open-source-ai-trading-tools) · [MCP servers for trading](https://aidesk.trade/guides/best-mcp-servers-for-crypto-trading) · [Claude Code desk](https://aidesk.trade/guides/how-to-set-up-an-ai-trading-desk-with-claude-code) · [Codex or Gemini CLI](https://aidesk.trade/guides/ai-trading-desk-with-codex-or-gemini-cli) · [all guides](https://aidesk.trade/guides/)
-
-<sub>Every repo and bot link is re-checked; dead ones go to the <a href="https://github.com/blsssdsavip/ai-trading-desk/blob/main/graveyard.md">graveyard</a>.</sub>
